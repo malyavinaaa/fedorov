@@ -1,0 +1,384 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  font-family: Roboto, sans-serif;
+  width: 1280px;
+  margin: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+li,
+blockquote {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  width: 100%;
+}
+
+button {
+  font: inherit;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1b2944;
+  padding: 40px 168px 0px 168px;
+}
+
+.header__logo {
+  width: 100px;
+  height: 28px;
+}
+
+.header__social-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.header__social-icon {
+  width: 20px;
+}
+
+.about {
+  background-color: #1b2944;
+  padding: 88px 168px 88px 168px;
+  display: flex;
+  align-items: center;
+  gap: 96px;
+}
+
+.description {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  min-width: 464px;
+}
+
+.photo {
+  width: 384px;
+  height: 384px;
+}
+
+.description_extra-gap {
+  margin-top: 12px;
+}
+
+.description_extra-double_gap {
+  margin-top: 24px;
+}
+
+.button {
+  width: 300px;
+  height: 66px;
+  text-transform: uppercase;
+  color: #1b2944;
+  font-family: Roboto, sans-serif;
+  font-weight: bold;
+  font-size: 12px;
+  line-height: 130%;
+  background-color: #ffbb01;
+  border-radius: 6px;
+  border: none;
+  box-shadow: 0 4px 0 0 #b68500;
+}
+
+.text__description {
+  font-family: Roboto, sans-serif;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 28px;
+  color: #fff;
+}
+
+.headline__name {
+  font-family: Roboto, sans-serif;
+  font-weight: bold;
+  font-size: 50px;
+  line-height: 59px;
+  color: #fff;
+}
+
+.subtitle {
+  font-family: Roboto, sans-serif;
+  font-weight: normal;
+  font-size: 24px;
+  line-height: 28px;
+  color: #ffbb01;
+}
+
+.advantages {
+  background-color: #141f35;
+}
+
+.section__heading {
+  font-family: Roboto, sans-serif;
+  font-weight: bold;
+  font-size: 36px;
+  line-height: 42px;
+  color: #fff;
+  padding-top: 88px;
+  padding-left: 168px;
+}
+
+.advantages__list {
+  padding: 48px 168px 88px 168px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 48px 16px;
+}
+
+.advantages__list__item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.icon {
+  margin-bottom: 4px;
+  width: 52px;
+  height: 52px;
+}
+
+.advantages__list__item__title {
+  font-family: Roboto, sans-serif;
+  font-weight: bold;
+  font-size: 24px;
+  line-height: 28px;
+  color: #fff;
+}
+
+.projects {
+  background-color: #1b2944;
+  z-index: -1;
+}
+
+.projects__card-list {
+  display: flex;
+  gap: 16px;
+  padding: 48px 168px 88px 168px;
+}
+
+.projects__card-list-item {
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 304px;
+  height: 304px;
+  padding-left: 33px;
+  padding-top: 164px;
+  border-radius: 6px;
+  z-index: 0;
+  position: relative;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: linear-gradient(
+    to bottom,
+    rgb(196, 196, 196, 0),
+    rgb(33, 62, 96)
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.card_type_charmel {
+  background-image: url(./images/charmel.jpg);
+}
+
+.card_type_course {
+  background-image: url(./images/golf.png);
+}
+
+.card_type_day {
+  background-image: url(./images/day.png);
+}
+
+.card__title {
+  font-family: Roboto, sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 28px;
+  color: #fff;
+  max-width: 170px;
+  z-index: 1;
+}
+
+.card_button {
+  width: 120px;
+  height: 36px;
+  color: #fff;
+  font-family: Roboto, sans-serif;
+  font-weight: bold;
+  font-size: 12px;
+  line-height: 130%;
+  background-color: #ec1f46;
+  border-radius: 6px;
+  border: none;
+  box-shadow: 0 2px 0 0 #ce1c3e;
+  text-decoration: none;
+  z-index: 1;
+}
+
+.card-link {
+  text-decoration: none;
+}
+
+.portfolio {
+  background-color: #141f35;
+}
+
+.portfolio_list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 16px 16px;
+  padding: 88px 168px 88px 168px;
+  list-style: none;
+}
+
+.portfolio__list-item {
+  width: 224px;
+  height: 224px;
+  border-radius: 6px;
+}
+
+.footer {
+  background-color: #1b2944;
+}
+
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+  padding: 38px 32px 42px 32px;
+  border-radius: 5px;
+  box-shadow: -5px 5px 0 0 #ffc41d;
+  gap: 16px;
+}
+
+.contact_form_title {
+  font-family: Roboto, sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 28px;
+  color: #000;
+  text-align: center;
+  width: 400px;
+  margin-bottom: 16px;
+}
+
+.contact-form__textfield {
+  all: inset;
+  width: 400px;
+  height: 70px;
+  border-radius: 5px;
+  background-color: #f8f8f8;
+  border: none;
+  font-family: Roboto, sans-serif;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 28px;
+  color: #949494;
+  padding: 0;
+  padding-left: 32px;
+}
+
+.button_form {
+  width: 400px;
+  margin-top: 16px;
+  padding: 0;
+}
+
+.footer_content {
+  display: flex;
+  flex-direction: row;
+  gap: 96px;
+  padding: 47px 168px 88px 168px;
+}
+
+.footer_contact_title {
+  font-family: Roboto, sans-serif;
+  font-weight: bold;
+  font-size: 24px;
+  line-height: 28px;
+  color: #fff;
+}
+
+.footer_contact_container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 3fr;
+  grid-template-areas:
+    "phone mail"
+    "social social"
+    "policy policy";
+  column-gap: 96px;
+  row-gap: 32px;
+}
+
+.footer_contact_container_item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 72px;
+  align-self: start;
+}
+
+.footer_contact_container_item_phone {
+  grid-area: phone;
+}
+.footer_contact_container_item_mail {
+  grid-area: mail;
+}
+
+.footer_contact_container_item_social {
+  grid-area: social;
+}
+
+.footer_contact_container_item_policy {
+  grid-area: policy;
+  justify-self: start;
+  align-self: end;
+  color: #949494;
+  text-decoration: underline;
+  font-family: Roboto, sans-serif;
+  font-weight: normal;
+  font-size: 15px;
+}
